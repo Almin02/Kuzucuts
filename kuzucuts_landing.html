@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="bs">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>KuzuCuts - Elegantni Frizerski Salon</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-color: #111;
+      color: #f5f5f5;
+      line-height: 1.6;
+    }
+    header {
+      background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('https://images.unsplash.com/photo-1519415943484-9fa1873496b9?auto=format&fit=crop&w=1600&q=80') no-repeat center/cover;
+      height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      color: #FFD700;
+    }
+    header h1 {
+      font-size: 4rem;
+      margin-bottom: 1rem;
+      text-transform: uppercase;
+      letter-spacing: 3px;
+    }
+    header p {
+      font-size: 1.3rem;
+      margin-bottom: 2rem;
+    }
+    .btn {
+      background: #FFD700;
+      color: #111;
+      padding: 12px 25px;
+      border: none;
+      font-size: 1rem;
+      cursor: pointer;
+      border-radius: 25px;
+      text-decoration: none;
+      transition: 0.3s;
+    }
+    .btn:hover {
+      background: #bfa300;
+    }
+    section {
+      padding: 60px 20px;
+      max-width: 1200px;
+      margin: auto;
+    }
+    h2 {
+      text-align: center;
+      color: #FFD700;
+      margin-bottom: 30px;
+      font-size: 2.5rem;
+    }
+    .about, .services, .gallery, .reviews, .contact {
+      margin-bottom: 50px;
+    }
+    .services ul {
+      list-style: none;
+      padding: 0;
+    }
+    .services li {
+      background: #222;
+      margin: 10px 0;
+      padding: 15px;
+      border-left: 4px solid #FFD700;
+    }
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 15px;
+    }
+    .gallery-grid img {
+      width: 100%;
+      border-radius: 10px;
+      border: 2px solid #FFD700;
+    }
+    .review {
+      background: #222;
+      padding: 20px;
+      margin: 15px 0;
+      border-radius: 10px;
+      border-left: 4px solid #FFD700;
+    }
+    footer {
+      background: #000;
+      text-align: center;
+      padding: 20px;
+      color: #aaa;
+      font-size: 0.9rem;
+    }
+    iframe {
+      width: 100%;
+      height: 300px;
+      border: none;
+      border-radius: 10px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Hero -->
+  <header>
+    <h1>KuzuCuts</h1>
+    <p>Elegancija. Stil. Samopouzdanje.</p>
+    <a href="#contact" class="btn">Rezerviši termin</a>
+  </header>
+
+  <!-- O nama -->
+  <section class="about">
+    <h2>O nama</h2>
+    <p>
+      Dobrodošli u <b>KuzuCuts</b> – salon gdje se ljepota i stil susreću s elegancijom.
+      Naš tim profesionalnih frizera koristi najmodernije tehnike i proizvode kako bi vaša kosa izgledala savršeno u svakoj prilici.
+    </p>
+  </section>
+
+  <!-- Usluge -->
+  <section class="services">
+    <h2>Usluge i cjenovnik</h2>
+    <ul>
+      <li>Muško šišanje – 15 KM</li>
+      <li>Žensko šišanje – 20 KM</li>
+      <li>Farbanje kose – od 40 KM</li>
+      <li>Svečane frizure – od 50 KM</li>
+      <li>Njega brade – 10 KM</li>
+    </ul>
+  </section>
+
+  <!-- Galerija -->
+  <section class="gallery">
+    <h2>Galerija radova</h2>
+    <div class="gallery-grid">
+      <img src="https://images.unsplash.com/photo-1590540179850-02ecbd6d52ef?auto=format&fit=crop&w=600&q=80" alt="Frizura 1">
+      <img src="https://images.unsplash.com/photo-1603297632441-6e7f2f4c8c26?auto=format&fit=crop&w=600&q=80" alt="Frizura 2">
+      <img src="https://images.unsplash.com/photo-1600948836101-1e6e9aa9b7a2?auto=format&fit=crop&w=600&q=80" alt="Frizura 3">
+      <img src="https://images.unsplash.com/photo-1621605815971-f35f28c166a3?auto=format&fit=crop&w=600&q=80" alt="Frizura 4">
+    </div>
+  </section>
+
+  <!-- Recenzije -->
+  <section class="reviews">
+    <h2>Šta kažu naši klijenti</h2>
+    <div class="review">⭐⭐⭐⭐⭐ "Najbolji frizerski salon u gradu! Vrhunska usluga i predivna atmosfera." – Amra</div>
+    <div class="review">⭐⭐⭐⭐⭐ "Uvijek izađem zadovoljna i nasmijana. Preporuka svima!" – Selma</div>
+    <div class="review">⭐⭐⭐⭐⭐ "Profesionalni, ljubazni i uvijek u trendu." – Emir</div>
+  </section>
+
+  <!-- Kontakt -->
+  <section id="contact" class="contact">
+    <h2>Kontakt i lokacija</h2>
+    <p><b>Telefon:</b> +387 62 123 456</p>
+    <p><b>Email:</b> info@kuzucuts.ba</p>
+    <p><b>Adresa:</b> Ulica Ljepote 12, Sarajevo</p>
+    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d11630.505611781803!2d18.4131!3d43.8563!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x4758c8c6f3a4b6a9%3A0xd88f3a7d51f9e8cf!2sSarajevo!5e0!3m2!1sbs!2sba!4v1634210832401"></iframe>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    &copy; 2025 KuzuCuts. Sva prava zadržana.
+  </footer>
+
+</body>
+</html>
